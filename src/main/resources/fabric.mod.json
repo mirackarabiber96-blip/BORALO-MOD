@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "boralo",
+  "version": "${version}",
+  "name": "BORALO MOD V1",
+  "description": "A video-evidence-based BoraLo content mod.",
+  "authors": ["BORALO MOD"],
+  "contact": {"sources": "https://github.com/mirackarabiber96-blip/BORALO-MOD"},
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {"main": ["dev.boralo.BoraloMod"]},
+  "depends": {"fabricloader": ">=0.16.10", "minecraft": "~1.21.4", "java": ">=21", "fabric-api": "*"}
+}
