@@ -72,3 +72,31 @@ These are collectible starter items, not finished wearable outfits. They are reg
 - Bobby1545 lightning powers — source video above; individual moves not yet specified.
 - BoraLo dark superpower — source video above; exact effect not yet specified.
 - Nitroksin, Hiperoksin, Shadoxine, Staroxine — named in official BoraLo video descriptions; mechanics not yet confirmed.
+
+
+## User-supplied character roster and skin-site cross-check
+
+The project owner supplied this requested roster: **Chris 1545, Yüce Usta (Great Master), Bobby 1545, Coco, Catalina, Cevdet Abi, BoraLo, Bars, CodeMan, TurkishMinecraftLegend**. Kevin1545 remains in the project from the earlier BoraLo first-party video description.
+
+Community skin sites and user-uploaded packs provide useful downloadable visual leads, but they are not official canon sources and can contain fan-made variants:
+- Skin Pack Maker's **Boralo Characters** pack lists Chris1545 (including a Dirt Arms variant), Coco, Kevin1545, and other BoraLo-related skins: https://www.skinpackmaker.com/skins/list/8QE20V
+- Skin Pack Maker's **Boralo bütün köy var** pack lists Catalina, Bobby1545, Kevin1545, Chris1545, Cevdet Abi, Yüce Usta V2, Entity303, and Bars: https://www.skinpackmaker.com/skins/list/WL3C7Y
+- Skin Pack Maker's **Boralo skin pack** lists CodeMan, Chris1545, TurkishMinecraftLegend, BoraLo, and other characters: https://www.skinpackmaker.com/pack/VSUC2N
+- MinecraftSkins profile search results also list TurkishMinecraftLegend and Chris1545 among BoraLo-related skins: https://www.minecraftskins.com/profile/7968196/boraloskinleri31
+- BoraLo's own video **Oyundan Çıkınca YÜCE USTA İLE KİM GÖRÜŞÜYOR?** names Bobby1545, Coco, Catalina, and Yüce Usta in its description: https://www.youtube.com/watch?v=MDpH0KCTimY
+- BoraLo's own video **THE GREAT MASTER HAS COME FOR REVENGE!!** mentions Bobby1545, CodeMan, Turkish Minecraft Legend, and Harkos: https://www.youtube.com/watch?v=QTwuGaaVLHw
+
+### Character cards added
+- Chris1545
+- Yüce Usta
+- Bobby1545 (existing)
+- Coco (existing)
+- Catalina (existing)
+- Cevdet Abi
+- BoraLo
+- Bars
+- CodeMan
+- TurkishMinecraftLegend
+- Kevin1545 (existing additional character)
+
+All newly added entries are **collectible character cards only**. Skin-site names are not enough to infer canonical appearance, powers, or abilities. Before creating wearable armor or character models, select a specific skin file and record its author/source; prefer BoraLo-published footage for canonical appearance. Current icons remain temporary Echo Shard placeholders until original textures are prepared.
