@@ -44,3 +44,31 @@ For each confirmed entry record video title/URL, timestamp or scene, exact name,
 - Staroxine — named in one BoraLo video description.
 
 These are research candidates only. Do not implement their abilities until the actual scenes are inspected and documented.
+
+
+## Additional first-party video findings
+
+5. **BORALO CHARACTERS IN REAL LIFE - Minecraft**
+   - https://www.youtube.com/watch?v=o0A_Ure5ka4
+   - BoraLo's own description names **Bobby1545, Catalina, Kevin1545, and Coco**. These four names are now included as collectible character-card items in the initial codebase. The video title/description does not establish outfit textures, so character armor designs remain pending visual inspection.
+
+6. **BOBBY BANA ULTRA ŞİMŞEK ÖZEL GÜÇLERİNİ VERDİ ⚡ - Minecraft**
+   - https://www.youtube.com/watch?v=xLkh5YGFD_4
+   - BoraLo's own description says Bobby1545 gives BoraLo special lightning powers. This is a confirmed power-theme lead; exact individual abilities, names, and timings must be taken from the footage before implementation.
+
+7. **BORALO'S NEW DARK SUPERPOWER - Minecraft**
+   - https://www.youtube.com/watch?v=r5_EOvzM-s4
+   - BoraLo's own title identifies a dark superpower. Its exact mechanics and visual details remain unverified.
+
+## Implemented initial content
+- Bobby1545 Character Card
+- Catalina Character Card
+- Kevin1545 Character Card
+- Coco Character Card
+
+These are collectible starter items, not finished wearable outfits. They are registered in the Ingredients creative tab and use a temporary vanilla Echo Shard icon until original character-specific textures are made from verified visual references.
+
+## Confirmed source leads still awaiting footage-level mechanics
+- Bobby1545 lightning powers — source video above; individual moves not yet specified.
+- BoraLo dark superpower — source video above; exact effect not yet specified.
+- Nitroksin, Hiperoksin, Shadoxine, Staroxine — named in official BoraLo video descriptions; mechanics not yet confirmed.
