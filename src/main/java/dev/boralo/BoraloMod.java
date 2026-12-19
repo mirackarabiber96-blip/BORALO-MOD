@@ -10,6 +10,7 @@ public final class BoraloMod implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        BoraloItems.register();
         LOGGER.info("BORALO MOD V1 initialized.");
     }
 }
